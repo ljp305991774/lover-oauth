@@ -1,0 +1,19 @@
+{
+  "client_id": "https://ljp305991774.github.io/lover-oauth/client.json",
+  "client_name": "Lover",
+  "redirect_uris": [
+    "loverapp://oauth/callback",
+    "http://127.0.0.1:8765/callback",
+    "http://localhost:8765/callback",
+    "https://ljp305991774.github.io/lover-oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech voice_generation flows user_read"
+}
